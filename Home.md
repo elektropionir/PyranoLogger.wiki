@@ -8,7 +8,7 @@ This PyranoLogger is a pyranometer equipped with a clock module and an SD card t
 
 The PyranoLogger uses off-the-shelve hardware components that are easy to find, while it is programmed in open-source Arduino code that runs on a MKR Zero board. The code is modular, making it possible to change or add specific functionality if you are at ease with the Arduino programming language.
 
-![](https://elektropionir.rs/wp-content/uploads/2022/08/IMG_20220610_105906565-768x576.jpeg)
+![](https://elektropionir.rs/wp-content/uploads/2023/11/PyranoLogger-display-web.jpg)
 
 The PyranoLogger has been made in 2023 by Elektropionir as a demonstration device for use in education and training.
 
